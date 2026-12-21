@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Overleaf operations for the Codex and Claude Code skill.
+"""Overleaf operations for the shared agent skill.
 
 Session-cookie access handles project management, collaboration and compilation.
 Git integration handles file content edits and project history.
@@ -36,7 +36,8 @@ OVERLEAF_BASE_URL = os.environ.get("OVERLEAF_BASE_URL", "https://www.overleaf.co
 OVERLEAF_GIT_HOST = os.environ.get("OVERLEAF_GIT_HOST", "git.overleaf.com")
 SESSION_COOKIE_NAME = "overleaf_session2"
 
-SKILL_ROOT = Path(__file__).resolve().parent.parent
+# 先定位技能目录，再解析链接；共享 scripts 不应共享账号和缓存。
+SKILL_ROOT = Path(__file__).parent.parent.resolve()
 AGENT_HOME = SKILL_ROOT.parent.parent if SKILL_ROOT.parent.name == "skills" else Path(os.environ.get("CODEX_HOME") or Path.home() / ".codex")
 DEFAULT_STATE_DIR = Path(os.environ.get("OVERLEAF_SKILL_STATE_DIR", AGENT_HOME / "overleaf-skills")).expanduser()
 DEFAULT_STATE_PATH = DEFAULT_STATE_DIR / "state.json"

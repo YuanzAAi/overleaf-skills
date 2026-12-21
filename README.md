@@ -2,7 +2,7 @@
 
 [简体中文](README.cn.md)
 
-Read, edit and compile Overleaf projects from **Codex** or **Claude Code**. One shared Python CLI, no MCP server and no pip dependencies.
+Read, edit and compile Overleaf projects from **Codex**, **Claude Code** or **Antigravity**. One shared Python CLI, no MCP server and no pip dependencies.
 
 ## Install
 
@@ -12,6 +12,7 @@ Requires **Python 3.10+** and **Git** on your PATH. Run the command for your cod
 | --- | --- |
 | Codex | `~/.codex/skills/overleaf-skills` (`CODEX_HOME` supported) |
 | Claude Code | `~/.claude/skills/overleaf-skills` (`CLAUDE_CONFIG_DIR` supported) |
+| Antigravity | `~/.gemini/config/skills/overleaf-skills` |
 
 **Windows / PowerShell**
 
@@ -33,7 +34,7 @@ curl -fsSL https://raw.githubusercontent.com/YuanzAAi/overleaf-skills/main/insta
 
 These commands download and execute this repository's installer; review [install.py](install.py) first. Add `--update` to update an existing installation, or `--uninstall` to remove skill files. Credential state and project caches are preserved.
 
-Both coding agents use the same script and instructions. The installer includes `agents/openai.yaml` for Codex and adds Claude Code's `allowed-tools` frontmatter only to its own installation.
+For Antigravity, use `--agent antigravity` in the commands above. Only Codex gets `agents/openai.yaml`; only Claude Code gets the `allowed-tools` field.
 
 ## Use
 

@@ -1,11 +1,11 @@
 ---
 name: overleaf-skills
-description: Operate Overleaf projects from Codex or Claude Code with session-cookie access, Git edits, project management, collaboration, compilation, and source/PDF/log downloads. Use when the user asks to set Overleaf credentials, copy, inspect or edit remote projects, manage project settings or collaborators, review comments or tracked changes, compile LaTeX, download artifacts, or inspect project history. Prefer local file tools when a project is already downloaded and only local inspection is requested.
+description: Reads, edits and compiles Overleaf projects. Use for Overleaf account setup, cloud project management, collaboration, tracked changes, Git history, and PDF, source or log downloads. For local-only inspection of downloaded files, use local file tools.
 ---
 
 # Overleaf Skills
 
-Use `scripts/overleaf_skill.py` relative to this SKILL.md. Invoke it with Python 3.10+ (`python` on Windows, usually `python3` on macOS). Resolve the installed path from the loaded skill, not the current working directory. The examples below use `<script>` for that absolute path.
+Run `scripts/overleaf_skill.py` relative to this SKILL.md with Python 3.10+ (`python` on Windows, usually `python3` on macOS and Linux). Use this skill's own path even if the scripts directory is linked, so the CLI uses the correct account and cache. The examples below use `<script>` for that absolute path.
 
 ## PDF Delivery
 

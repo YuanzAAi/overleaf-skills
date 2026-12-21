@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-在 **Codex** 或 **Claude Code** 中读取、编辑和编译 Overleaf 项目。共用一套 Python CLI，不需要 MCP 服务或额外 pip 依赖。
+在 **Codex**、**Claude Code** 或 **Antigravity** 中读取、编辑和编译 Overleaf 项目。共用一套 Python CLI，不需要 MCP 服务或额外 pip 依赖。
 
 ## 安装
 
@@ -12,6 +12,7 @@
 | --- | --- |
 | Codex | `~/.codex/skills/overleaf-skills`，支持 `CODEX_HOME` |
 | Claude Code | `~/.claude/skills/overleaf-skills`，支持 `CLAUDE_CONFIG_DIR` |
+| Antigravity | `~/.gemini/config/skills/overleaf-skills` |
 
 **Windows / PowerShell**
 
@@ -33,7 +34,7 @@ curl -fsSL https://raw.githubusercontent.com/YuanzAAi/overleaf-skills/main/insta
 
 以上命令会下载并执行本仓库的安装程序，可以先查看 [install.py](install.py)。在命令末尾加 `--update` 更新，或加 `--uninstall` 卸载；两者都保留账号状态和项目缓存。
 
-Codex 和 Claude Code 共用脚本和操作说明。安装器为 Codex 安装 `agents/openai.yaml`，仅在 Claude Code 的入口中加入 `allowed-tools` 字段。
+Antigravity 将上述命令的参数换成 `--agent antigravity` 即可。只有 Codex 安装 `agents/openai.yaml`，只有 Claude Code 的入口添加 `allowed-tools`。
 
 ## 使用
 
